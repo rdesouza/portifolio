@@ -1,4 +1,4 @@
-Olá, Bem vindo ao meu portfólio.
+<h2>Olá, Bem vindo ao meu portfólio.</h2>
 
 ## Ferramentas utilizadas:
 
