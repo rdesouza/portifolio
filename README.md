@@ -1,10 +1,17 @@
 <h1>Olá, Bem-vindo ao meu portfólio.</h1>
+https://./previa.png
 
 ## Ferramentas utilizadas:
 
-* HTML
+* HTML 5
 
-* CSS e Flex-box
+* CSS3 e Flexbox
+
+* GitHub Codespaces
+
+* VSCode
+
+
 
 ## Feito por:
 
