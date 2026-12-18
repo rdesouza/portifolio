@@ -1,15 +1,10 @@
-<h1>Olá, Bem vindo ao meu portfólio.</h1>
+<h1>Olá, Bem-vindo ao meu portfólio.</h1>
 
 ## Ferramentas utilizadas:
 
 * HTML
 
-* CSS
-
-* Flex-box
-
-<h2>Git Push </h2>
-    * Feito com conexão ssh e chave hexadecimal
+* CSS e Flex-box
 
 ## Feito por:
 
