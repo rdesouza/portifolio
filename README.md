@@ -2,7 +2,7 @@
 
 Portfólio pessoal com página inicial, seção sobre e currículo.
 
-https://./Assets/previa.PNG
+https://./Assets/previa.png
 
 ## Ferramentas utilizadas:
 
