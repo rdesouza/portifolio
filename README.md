@@ -1,5 +1,8 @@
 <h1>Olá, Bem-vindo ao meu portfólio.</h1>
-https://./previa.png
+
+Portfólio pessoal com página inicial, seção sobre e currículo.
+
+https://./Assets/previa.PNG
 
 ## Ferramentas utilizadas:
 
